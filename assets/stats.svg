@@ -23,23 +23,23 @@
 
   
   <g class="fade" style="animation-delay:0s">
-    <text x="40" y="98" class="sans" font-size="34" font-weight="800" fill="#c0caf5">3,978</text>
+    <text x="40" y="98" class="sans" font-size="34" font-weight="800" fill="#c0caf5">3,979</text>
     <text x="40" y="122" class="mono" font-size="12" fill="#565f89">total contributions</text>
   </g>
   
   <g class="fade" style="animation-delay:0.1s">
-    <text x="220" y="98" class="sans" font-size="34" font-weight="800" fill="#bb9af7">43<tspan class="flame" font-size="26"> 🔥</tspan></text>
+    <text x="220" y="98" class="sans" font-size="34" font-weight="800" fill="#bb9af7">44<tspan class="flame" font-size="26"> 🔥</tspan></text>
     <text x="220" y="122" class="mono" font-size="12" fill="#565f89">current streak (days)</text>
   </g>
   
   <g class="fade" style="animation-delay:0.2s">
-    <text x="400" y="98" class="sans" font-size="34" font-weight="800" fill="#7aa2f7">43</text>
+    <text x="400" y="98" class="sans" font-size="34" font-weight="800" fill="#7aa2f7">44</text>
     <text x="400" y="122" class="mono" font-size="12" fill="#565f89">longest streak (days)</text>
   </g>
 
-  <text x="40" y="186" class="mono" font-size="12" fill="#565f89">last 52 weeks · 3,077 contributions</text>
-  <path d="M40.0 268.5 L49.8 270.0 L59.6 267.0 L69.4 270.0 L79.2 267.6 L89.0 270.0 L98.8 269.8 L108.6 270.0 L118.4 270.0 L128.2 268.3 L138.0 269.8 L147.8 269.8 L157.6 268.1 L167.5 269.7 L177.3 264.3 L187.1 267.8 L196.9 265.1 L206.7 268.5 L216.5 269.8 L226.3 266.4 L236.1 264.9 L245.9 269.0 L255.7 269.7 L265.5 268.1 L275.3 268.6 L285.1 257.0 L294.9 263.7 L304.7 253.8 L314.5 252.4 L324.3 250.6 L334.1 246.0 L343.9 262.9 L353.7 266.3 L363.5 261.9 L373.3 263.2 L383.1 262.6 L392.9 264.6 L402.7 267.6 L412.5 264.3 L422.4 260.5 L432.2 267.5 L442.0 265.3 L451.8 251.6 L461.6 243.1 L471.4 252.9 L481.2 242.3 L491.0 236.5 L500.8 226.2 L510.6 200.0 L520.4 246.8 L530.2 234.5 L540.0 244.8 L540 270 L40 270 Z" fill="url(#fill)" class="area"/>
-  <path d="M40.0 268.5 L49.8 270.0 L59.6 267.0 L69.4 270.0 L79.2 267.6 L89.0 270.0 L98.8 269.8 L108.6 270.0 L118.4 270.0 L128.2 268.3 L138.0 269.8 L147.8 269.8 L157.6 268.1 L167.5 269.7 L177.3 264.3 L187.1 267.8 L196.9 265.1 L206.7 268.5 L216.5 269.8 L226.3 266.4 L236.1 264.9 L245.9 269.0 L255.7 269.7 L265.5 268.1 L275.3 268.6 L285.1 257.0 L294.9 263.7 L304.7 253.8 L314.5 252.4 L324.3 250.6 L334.1 246.0 L343.9 262.9 L353.7 266.3 L363.5 261.9 L373.3 263.2 L383.1 262.6 L392.9 264.6 L402.7 267.6 L412.5 264.3 L422.4 260.5 L432.2 267.5 L442.0 265.3 L451.8 251.6 L461.6 243.1 L471.4 252.9 L481.2 242.3 L491.0 236.5 L500.8 226.2 L510.6 200.0 L520.4 246.8 L530.2 234.5 L540.0 244.8" fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
+  <text x="40" y="186" class="mono" font-size="12" fill="#565f89">last 52 weeks · 3,078 contributions</text>
+  <path d="M40.0 268.4 L49.8 270.0 L59.6 266.8 L69.4 270.0 L79.2 267.5 L89.0 270.0 L98.8 269.8 L108.6 270.0 L118.4 270.0 L128.2 268.2 L138.0 269.8 L147.8 269.8 L157.6 268.0 L167.5 269.6 L177.3 263.0 L187.1 268.6 L196.9 264.1 L206.7 268.9 L216.5 270.0 L226.3 263.9 L236.1 266.9 L245.9 268.9 L255.7 267.7 L265.5 270.0 L275.3 267.8 L285.1 256.7 L294.9 261.4 L304.7 249.9 L314.5 256.0 L324.3 247.4 L334.1 245.8 L343.9 263.5 L353.7 265.5 L363.5 261.6 L373.3 261.6 L383.1 263.5 L392.9 264.4 L402.7 267.5 L412.5 263.7 L422.4 259.6 L432.2 267.7 L442.0 265.2 L451.8 250.1 L461.6 241.8 L471.4 247.2 L481.2 242.5 L491.0 231.1 L500.8 224.1 L510.6 200.0 L520.4 246.1 L530.2 231.8 L540.0 244.2 L540 270 L40 270 Z" fill="url(#fill)" class="area"/>
+  <path d="M40.0 268.4 L49.8 270.0 L59.6 266.8 L69.4 270.0 L79.2 267.5 L89.0 270.0 L98.8 269.8 L108.6 270.0 L118.4 270.0 L128.2 268.2 L138.0 269.8 L147.8 269.8 L157.6 268.0 L167.5 269.6 L177.3 263.0 L187.1 268.6 L196.9 264.1 L206.7 268.9 L216.5 270.0 L226.3 263.9 L236.1 266.9 L245.9 268.9 L255.7 267.7 L265.5 270.0 L275.3 267.8 L285.1 256.7 L294.9 261.4 L304.7 249.9 L314.5 256.0 L324.3 247.4 L334.1 245.8 L343.9 263.5 L353.7 265.5 L363.5 261.6 L373.3 261.6 L383.1 263.5 L392.9 264.4 L402.7 267.5 L412.5 263.7 L422.4 259.6 L432.2 267.7 L442.0 265.2 L451.8 250.1 L461.6 241.8 L471.4 247.2 L481.2 242.5 L491.0 231.1 L500.8 224.1 L510.6 200.0 L520.4 246.1 L530.2 231.8 L540.0 244.2" fill="none" stroke="url(#ac)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
   <line x1="40" y1="270.5" x2="540" y2="270.5" stroke="#565f89" stroke-opacity="0.3"/>
 
   <line x1="570" y1="40" x2="570" y2="260" stroke="#565f89" stroke-opacity="0.25"/>
@@ -53,5 +53,5 @@
     <text x="616" y="182" class="sans" font-size="13" fill="#a9b1d6">Python <tspan fill="#565f89">7.4%</tspan></text></g><g class="fade" style="animation-delay:0.7s"><circle cx="740" cy="178" r="5" fill="#f1e05a"/>
     <text x="751" y="182" class="sans" font-size="13" fill="#a9b1d6">JavaScript <tspan fill="#565f89">6.4%</tspan></text></g>
 
-  <text x="870" y="282" text-anchor="end" class="mono" font-size="10" fill="#3b4261">updated 2026-12-10</text>
+  <text x="870" y="282" text-anchor="end" class="mono" font-size="10" fill="#3b4261">updated 2026-12-11</text>
 </svg>
